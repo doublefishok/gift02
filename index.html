@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1号管家---您公司的易耗品管家</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+QingKe+HuangYou&family=ZCOOL+XiaoWei&family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-circle">1</div>
+      <div>
+        <div class="brand-title">1号管家</div>
+        <div class="brand-sub">您公司的易耗品管家</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <button class="link" data-scroll-to="#hero">首页</button>
+      <button class="link" data-scroll-to="#catalog" data-category="">全部</button>
+      <button class="link" data-scroll-to="#catalog" data-category="礼品">礼品</button>
+      <button class="link" data-scroll-to="#catalog" data-category="桶装水">桶装水</button>
+      <button class="link" data-scroll-to="#catalog" data-category="酒水">酒水</button>
+      <button class="link" data-scroll-to="#catalog" data-category="办公用品">办公用品</button>
+      <button class="link" data-scroll-to="#about">关于我们</button>
+      <button class="link" data-scroll-to="#contact">联系</button>
+    </nav>
+    <div class="actions">
+      <button id="cart-button" class="ghost-btn">购物车 <span id="cart-count" class="pill">0</span></button>
+      <div id="user-box" class="user-box">
+        <button id="login-toggle" class="primary-btn">登录 / 注册</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">甄选礼遇 · 定制心意</p>
+        <h1>您只管专注大事，琐事交给我</h1>
+        <p class="lead">展示精选礼品、活动与品牌故事，支持在线下单，提供登录与注册体验，方便客户快速下单与跟进。</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-scroll-to="#catalog">选购产品</button>
+          <button class="ghost-btn" data-scroll-to="#about">了解品牌</button>
+        </div>
+        <div class="stats">
+          <div><strong>5000+</strong><span>企业礼赠合作</span></div>
+          <div><strong>48h</strong><span>快速配送覆盖</span></div>
+          <div><strong>98%</strong><span>满意度回访</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="tag">本周上新</div>
+        <h3>限量「暖意冬日」礼盒</h3>
+        <p>精选冬日热饮套装与香薰，传递温暖心意。支持定制贺卡与企业Logo。</p>
+        <div class="price">¥ 268 起</div>
+        <button class="primary-btn" data-scroll-to="#catalog">立即选购</button>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Product Catalog</p>
+          <h2>产品目录</h2>
+          <p class="muted">查看所有产品，包括礼品、桶装水、酒水、办公用品等，点击查看详情或加入购物车。</p>
+        </div>
+        <div class="filters">
+          <input id="search-input" class="input" type="search" placeholder="搜索产品名称或标签...">
+          <select id="tag-filter" class="input">
+            <option value="">全部类别</option>
+            <option value="礼品">礼品</option>
+            <option value="桶装水">桶装水</option>
+            <option value="酒水">酒水</option>
+            <option value="办公用品">办公用品</option>
+            <optgroup label="其他标签">
+              <option value="节日">节日</option>
+              <option value="商务">商务</option>
+              <option value="生日">生日</option>
+              <option value="婚礼">婚礼</option>
+              <option value="居家">居家</option>
+              <option value="美食">美食</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+      <div id="gift-grid" class="grid"></div>
+      <div id="empty-state" class="empty hidden">暂无产品，稍后再来看看。</div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="section-head">
+        <p class="eyebrow">About Us</p>
+        <h2>品牌与服务</h2>
+        <p class="muted">我们专注企业与个人礼赠，提供策划、定制、包装与配送的一站式解决方案。</p>
+      </div>
+      <div class="columns">
+        <div class="card">
+          <h3>精选供应链</h3>
+          <p>与 100+ 品牌合作，确保正品直供与品质把控。</p>
+        </div>
+        <div class="card">
+          <h3>创意定制</h3>
+          <p>提供贺卡、包装、刻字与企业视觉定制，让礼品更有温度。</p>
+        </div>
+        <div class="card">
+          <h3>履约与售后</h3>
+          <p>48 小时出库、物流全程可视，专属客服跟进售后。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Order & Contact</p>
+        <h2>下单与咨询</h2>
+        <p class="muted">填写信息提交订单，或通过客服渠道沟通大额/定制需求。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="order-form" class="card form">
+          <div class="form-row">
+            <div class="field">
+              <label>联系人</label>
+              <input name="name" class="input" required placeholder="您的姓名">
+            </div>
+            <div class="field">
+              <label>邮箱</label>
+              <input name="email" type="email" class="input" required placeholder="name@example.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>电话</label>
+              <input name="phone" class="input" required placeholder="用于配送及通知">
+            </div>
+            <div class="field">
+              <label>地址</label>
+              <input name="address" class="input" required placeholder="省市区 + 详细地址">
+            </div>
+          </div>
+          <div class="field">
+            <label>备注/定制需求</label>
+            <textarea name="note" class="input" rows="3" placeholder="贺卡、包装、发票等要求"></textarea>
+          </div>
+          <div class="order-summary">
+            <div>当前购物车合计：<strong id="order-total">¥0</strong></div>
+            <button type="submit" class="primary-btn full">提交订单</button>
+            <div id="order-message" class="helper muted"></div>
+          </div>
+        </form>
+        <div class="card contact-card">
+          <h3>客服与渠道</h3>
+          <ul class="contact-list">
+            <li><span class="pill">热线</span> 400-800-7788</li>
+            <li><span class="pill">邮箱</span> hi@gift-boutique.com</li>
+            <li><span class="pill">企业合作</span> b2b@gift-boutique.com</li>
+          </ul>
+          <p class="muted">支持月结、开票、批量发货与仓配；可签订隐私协议。</p>
+          <div class="card note">
+            <strong>提示</strong>
+            <p>登录后可查看历史订单，未登录亦可提交订单，客服将回拨确认。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 1号管家---您公司的易耗品管家</div>
+    <div class="footer-links">
+      <a href="#hero">首页</a>
+      <a href="#catalog">产品</a>
+      <a href="#about">关于</a>
+      <a href="#contact">下单</a>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal hidden" style="display: none; visibility: hidden;">
+    <div class="modal-content">
+      <button id="modal-close" class="close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
