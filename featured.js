@@ -33,7 +33,7 @@ function escapeHtml(value) {
 
 function fallbackSvg(title) {
   const safe = String(title || 'Gift').slice(0, 20);
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#0f172a"/><rect x="24" y="24" width="752" height="552" rx="28" fill="#1e293b" stroke="#334155"/><text x="400" y="290" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#94a3b8">${safe}</text><text x="400" y="340" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#64748b">Image unavailable</text></svg>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#f1f4fa"/><rect x="24" y="24" width="752" height="552" rx="28" fill="#ffffff" stroke="#dde3ee"/><text x="400" y="290" text-anchor="middle" font-size="34" font-family="sans-serif" fill="#6b7a90">${safe}</text><text x="400" y="340" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#9aa8bb">Image unavailable</text></svg>`;
   return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
 }
 
@@ -204,7 +204,7 @@ function openCart() {
       <h3>购物车</h3>
       <div class="cart-panel">
         ${state.cart.map(item => `
-          <div class="cart-item" style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.08);">
+          <div class="cart-item" style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(15,23,42,0.08);">
             <div style="flex:1;">
               <div>${escapeHtml(item.name)}</div>
               <div class="muted">¥${escapeHtml(item.price)} × ${escapeHtml(item.qty)}</div>
