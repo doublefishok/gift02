@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>特色产品 · 1号管家</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-circle">1</div>
+      <div>
+        <div class="brand-title">1号管家</div>
+        <div class="brand-sub">您公司的易耗品管家</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a class="link" href="./index.html#hero">首页</a>
+      <a class="link" href="./index.html#catalog">全部</a>
+      <a class="link" href="./index.html#catalog">礼品</a>
+      <a class="link" href="./index.html#catalog">桶装水</a>
+      <a class="link" href="./index.html#catalog">酒水</a>
+      <a class="link" href="./index.html#catalog">办公用品</a>
+      <a class="link active" href="./featured.html">特色产品</a>
+      <a class="link" href="./index.html#about">关于我们</a>
+      <a class="link" href="./index.html#contact">联系</a>
+    </nav>
+    <div class="actions">
+      <button id="cart-button" class="ghost-btn">购物车 <span id="cart-count" class="pill">0</span></button>
+      <a class="primary-btn" href="./index.html" style="text-decoration: none;">返回主站</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured Selection</p>
+          <h2>特色产品</h2>
+          <p class="muted">由主理人从全部品类中挑出的重点推荐。标签含「特色」「推荐」或「精选」的商品会自动出现在这里。</p>
+        </div>
+        <div class="filters">
+          <input id="featured-search" class="input" type="search" placeholder="在特色产品中搜索...">
+        </div>
+      </div>
+      <div id="featured-grid" class="grid"></div>
+      <div id="featured-empty" class="empty hidden">
+        <p>暂无特色产品。</p>
+        <p class="muted">在管理后台给商品标签加上「特色」或「推荐」，它就会出现在这一页。</p>
+        <p><a class="link-btn" href="./index.html#catalog">先去产品目录看看</a></p>
+      </div>
+      <div id="featured-loading" class="empty">正在加载特色产品...</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2026 1号管家---您公司的易耗品管家</div>
+    <div class="footer-links">
+      <a href="./index.html#hero">首页</a>
+      <a href="./index.html#catalog">产品</a>
+      <a href="./featured.html">特色产品</a>
+      <a href="./index.html#contact">下单</a>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal hidden" style="display: none; visibility: hidden;">
+    <div class="modal-content">
+      <button id="modal-close" class="close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="./featured.js"></script>
+</body>
+</html>

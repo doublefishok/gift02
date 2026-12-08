@@ -705,3 +705,9 @@ main { padding: 0 32px 48px; }
   .brand-sub { font-size: 11px; }
   .logo-circle { width: 48px; height: 48px; font-size: 30px; }
 }
+
+/* 特色产品页：导航中的 a 标签与选中态 */
+.nav a.link { text-decoration: none; display: inline-flex; align-items: center; }
+.nav .link.active { color: #ffffff; background: rgba(255, 255, 255, 0.14); }
+.nav .link { white-space: nowrap; }
+.actions > * { white-space: nowrap; flex-shrink: 0; }
