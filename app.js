@@ -12,13 +12,13 @@ function fallbackSvgDataUrl(title = 'Gift') {
   <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#7c4dff" stop-opacity="0.35"/>
-        <stop offset="1" stop-color="#2d9cdb" stop-opacity="0.25"/>
+        <stop offset="0" stop-color="#8b7cf6" stop-opacity="0.14"/>
+        <stop offset="1" stop-color="#6aa9e0" stop-opacity="0.12"/>
       </linearGradient>
     </defs>
-    <rect width="100%" height="100%" fill="#0f172a"/>
-    <rect x="24" y="24" width="752" height="552" rx="28" fill="url(#g)" stroke="rgba(255,255,255,0.18)"/>
-    <g fill="rgba(255,255,255,0.92)">
+    <rect width="100%" height="100%" fill="#f1f4fa"/>
+    <rect x="24" y="24" width="752" height="552" rx="28" fill="url(#g)" stroke="rgba(15,23,42,0.10)"/>
+    <g fill="#7c8aa0">
       <path d="M400 220c-45 0-80 35-80 80s35 80 80 80 80-35 80-80-35-80-80-80zm0 32c27 0 48 21 48 48s-21 48-48 48-48-21-48-48 21-48 48-48z"/>
       <path d="M310 430c0-38 34-70 90-70s90 32 90 70v12H310v-12z" opacity="0.85"/>
       <text x="400" y="170" text-anchor="middle" font-size="34" font-family="Inter,Segoe UI,Arial" font-weight="700">${safeTitle}</text>
@@ -693,7 +693,7 @@ function renderGifts() {
            loading="${loadingAttr}"
            decoding="async"
            fetchpriority="${fetchPriority}"
-           style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px 8px 0 0; background: #1e293b;">
+           style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px 8px 0 0; background: #eef2f8;">
       <div class="badge">${gift.tags || '礼品'}</div>
       <h3>${gift.name}</h3>
       <p class="muted">${gift.description || ''}</p>
@@ -729,7 +729,7 @@ function openGiftModal(gift) {
            loading="eager"
            decoding="async"
            fetchpriority="high"
-           style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 12px; margin-bottom: 16px; background: #1e293b;">
+           style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 12px; margin-bottom: 16px; background: #eef2f8;">
       <div class="badge">${gift.tags || '礼品'}</div>
       <h2>${gift.name}</h2>
       <div class="price">¥${gift.price ?? '—'}</div>
@@ -768,7 +768,7 @@ function openCartModal() {
           <div class="cart-item">
             <img src="${hasValidItemImageUrl ? itemImageUrl : fallbackSvgDataUrl(item.name)}" 
                  alt="${item.name}"
-                 style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px; background: #1e293b;">
+                 style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px; background: #eef2f8;">
             <div class="info">
               <div>${item.name}</div>
               <div class="muted">¥${item.price} · 数量 ${item.qty}</div>
